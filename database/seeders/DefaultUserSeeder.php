@@ -95,6 +95,7 @@ class DefaultUserSeeder extends Seeder
             'roles_permission' => 1,
             'kpi' => 1,
             'accounting' => 1,
+            'payroll' => 1,
         ]);
 
         Subscription::create([

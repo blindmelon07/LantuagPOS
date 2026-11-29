@@ -383,6 +383,20 @@ export const userMenu = [
         ],
     },
     {
+        title: "payroll.title",
+        name: "payroll",
+        fontIcon: <FontAwesomeIcon icon={faMoneyCheckDollar} />,
+        to: "/app/user/payroll",
+        class: "d-flex",
+        permission: Permissions.MANAGE_PAYROLL,
+        items: [
+            {
+                title: getFormattedMessage("payroll.title"),
+                to: "/app/user/payroll",
+            },
+        ],
+    },
+    {
         title: "reports.title",
         name: "reports",
         fontIcon: <FontAwesomeIcon icon={faChartColumn} />,

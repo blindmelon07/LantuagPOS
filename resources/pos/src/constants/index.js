@@ -741,6 +741,7 @@ export const Permissions = {
     MANAGE_REPORTS: "manage_reports",
     MANAGE_KPI: "manage_kpi",
     MANAGE_ACCOUNTING: "manage_accounting",
+    MANAGE_PAYROLL: "manage_payroll",
     MANAGE_EMAIL_TEMPLATES: "manage_email_templates",
     MANAGE_QUOTATION: "manage_quotations",
     MANAGE_SMS_API: "manage_sms_apis",
@@ -1148,6 +1149,7 @@ export const planFeatures = [
     { name: "plans.roles.permission.support.label", key: "roles_permission", selected: false },
     { name: "kpi.title", key: "kpi", selected: false },
     { name: "accounting.title", key: "accounting", selected: false },
+    { name: "payroll.title", key: "payroll", selected: false },
 ];
 
 export const permissionMappings = {
@@ -1188,6 +1190,7 @@ export const permissionMappings = {
     manage_store: "/app/user/store",
     manage_kpi: "/app/user/kpi",
     manage_accounting: "/app/user/accounting",
+    manage_payroll: "/app/user/payroll",
 };
 
 export const paymentOptions = {

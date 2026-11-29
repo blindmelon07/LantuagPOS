@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\API\AuthController;
 use App\Http\Controllers\API\KpiAPIController;
 use App\Http\Controllers\API\AccountingAPIController;
+use App\Http\Controllers\API\PayrollAPIController;
 use App\Http\Controllers\StoreAPIController;
 use App\Http\Controllers\API\HoldAPIController;
 use App\Http\Controllers\API\RoleAPIController;
@@ -490,6 +491,27 @@ Route::middleware(['auth:sanctum', 'verified'])->group(function () {
             Route::get('cash-book', [AccountingAPIController::class, 'cashBook']);
             Route::get('purchases/{purchaseId}/payments', [AccountingAPIController::class, 'purchasePayments']);
             Route::post('purchases/{purchaseId}/payments', [AccountingAPIController::class, 'storePurchasePayment']);
+        });
+
+        // Payroll
+        Route::middleware(['permission:manage_payroll', 'plan_feature:payroll'])->prefix('payroll')->group(function () {
+            Route::get('options', [PayrollAPIController::class, 'options']);
+            Route::get('employees', [PayrollAPIController::class, 'employees']);
+            Route::post('employees', [PayrollAPIController::class, 'storeEmployee']);
+            Route::put('employees/{id}', [PayrollAPIController::class, 'updateEmployee']);
+            Route::delete('employees/{id}', [PayrollAPIController::class, 'deleteEmployee']);
+            Route::get('runs', [PayrollAPIController::class, 'runs']);
+            Route::post('runs', [PayrollAPIController::class, 'storeRun']);
+            Route::get('runs/{id}', [PayrollAPIController::class, 'showRun']);
+            Route::put('runs/{id}', [PayrollAPIController::class, 'updateRun']);
+            Route::delete('runs/{id}', [PayrollAPIController::class, 'deleteRun']);
+            Route::post('runs/{id}/recalculate', [PayrollAPIController::class, 'recalculate']);
+            Route::post('runs/{id}/approve', [PayrollAPIController::class, 'approve']);
+            Route::post('runs/{id}/reopen', [PayrollAPIController::class, 'reopen']);
+            Route::post('runs/{id}/pay', [PayrollAPIController::class, 'pay']);
+            Route::post('runs/{id}/employees', [PayrollAPIController::class, 'addEmployee']);
+            Route::put('runs/{id}/payslips/{payslipId}', [PayrollAPIController::class, 'updatePayslip']);
+            Route::delete('runs/{id}/payslips/{payslipId}', [PayrollAPIController::class, 'removePayslip']);
         });
     });
 });

@@ -62,6 +62,7 @@ class PlanRepository extends BaseRepository
                 'roles_permission' => in_array('roles_permission', $input['features']),
                 'kpi' => in_array('kpi', $input['features']),
                 'accounting' => in_array('accounting', $input['features']),
+                'payroll' => in_array('payroll', $input['features']),
             ]);
 
             DB::commit();
@@ -98,6 +99,7 @@ class PlanRepository extends BaseRepository
                 'roles_permission' => in_array('roles_permission', $input['features']),
                 'kpi' => in_array('kpi', $input['features']),
                 'accounting' => in_array('accounting', $input['features']),
+                'payroll' => in_array('payroll', $input['features']),
             ]);
 
             DB::commit();

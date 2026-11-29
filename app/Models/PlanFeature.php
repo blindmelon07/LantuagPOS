@@ -22,6 +22,7 @@ class PlanFeature extends Model
         'roles_permission',
         'kpi',
         'accounting',
+        'payroll',
     ];
 
     /** Plan feature => permissions that are hidden when the plan doesn't include it. */
@@ -35,6 +36,7 @@ class PlanFeature extends Model
         'roles_permission' => ['manage_roles'],
         'kpi' => ['manage_kpi'],
         'accounting' => ['manage_accounting'],
+        'payroll' => ['manage_payroll'],
     ];
 
     public function restrictedPermissions(): array

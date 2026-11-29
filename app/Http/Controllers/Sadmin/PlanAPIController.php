@@ -148,6 +148,7 @@ class PlanAPIController extends AppBaseController
             'roles_permission',
             'kpi',
             'accounting',
+            'payroll',
         ];
         return $this->sendResponse($features, 'Plan features retrieved successfully');
     }

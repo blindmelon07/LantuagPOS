@@ -133,6 +133,10 @@ class DefaultPermissionsSeeder extends Seeder
                 'name' => 'manage_accounting',
                 'display_name' => 'Manage Accounting'
             ],
+            [
+                'name' => 'manage_payroll',
+                'display_name' => 'Manage Payroll'
+            ],
         ];
 
         foreach ($permissions as $permission) {

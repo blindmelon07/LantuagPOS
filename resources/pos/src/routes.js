@@ -1,6 +1,8 @@
 import Dashboard from "./components/dashboard/Dashboard";
 import KpiDashboard from "./components/kpi/KpiDashboard";
 import Accounting from "./components/accounting/Accounting";
+import Payroll from "./components/payroll/Payroll";
+import PayrollRunDetail from "./components/payroll/PayrollRunDetail";
 import Brands from "./components/brands/Brands";
 import Currencies from "./components/currency/Currencies";
 import Warehouses from "./components/warehouse/Warehouses";
@@ -154,6 +156,16 @@ export const route = [
         path: "accounting",
         ele: <Accounting />,
         permission: Permissions.MANAGE_ACCOUNTING,
+    },
+    {
+        path: "payroll",
+        ele: <Payroll />,
+        permission: Permissions.MANAGE_PAYROLL,
+    },
+    {
+        path: "payroll/:id",
+        ele: <PayrollRunDetail />,
+        permission: Permissions.MANAGE_PAYROLL,
     },
     {
         path: "brands",
