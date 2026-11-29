@@ -1,0 +1,29 @@
+- generic [ref=f1e4]:
+  - button [ref=f1e6] [cursor=pointer]:
+    - img [aria-hidden] [ref=f1e8]: 
+  - generic [ref=f1e12]:
+    - generic [ref=f1e13]:
+      - link:
+        - /url: /
+    - generic [ref=f1e14]:
+      - heading "Sign In" [level=1] [ref=f1e15]
+      - generic [ref=f1e16]:
+        - generic [ref=f1e17]:
+          - generic [ref=f1e18]: "Email :"
+          - generic [ref=f1e19]: "*"
+          - textbox "Enter Email" [ref=f1e20]
+        - generic [ref=f1e21]:
+          - generic [ref=f1e23]:
+            - generic [ref=f1e24]:
+              - text: "Password:"
+              - generic [ref=f1e25]: "*"
+            - link "Forgot Password ?" [ref=f1e26] [cursor=pointer]:
+              - /url: /app/forgot-password
+          - generic [ref=f1e27]:
+            - textbox "Enter Password" [ref=f1e28]
+            - img [aria-hidden] [ref=f1e30] [cursor=pointer]: 
+        - button "Login" [ref=f1e33] [cursor=pointer]
+        - generic [ref=f1e35]:
+          - text: Not registered yet?
+          - link "Register Here" [ref=f1e36] [cursor=pointer]:
+            - /url: /app/register

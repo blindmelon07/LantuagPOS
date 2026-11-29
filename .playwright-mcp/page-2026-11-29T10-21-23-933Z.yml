@@ -1,0 +1,266 @@
+- generic [ref=f2e5]:
+  - generic [ref=f2e8]:
+    - generic [ref=f2e9]:
+      - button "Store My Store" [ref=f2e11] [cursor=pointer]:
+        - generic [ref=f2e12]:
+          - img [aria-hidden] [ref=f2e13]: 
+          - generic [ref=f2e15]:
+            - generic [ref=f2e16]: Store
+            - generic [ref=f2e17]: My Store
+          - img [aria-hidden] [ref=f2e18]: 
+      - text: 
+    - generic [ref=f2e20]:
+      - searchbox "Search" [ref=f2e23]
+      - navigation [ref=f2e27]:
+        - list [ref=f2e28]:
+          - listitem [ref=f2e29]:
+            - button [ref=f2e30] [cursor=pointer]:
+              - img [aria-hidden] [ref=f2e33]: 
+              - link "Dashboard" [ref=f2e36]:
+                - /url: /app/user/dashboard
+          - listitem [ref=f2e37]:
+            - button "Products" [ref=f2e38] [cursor=pointer]
+            - text:      
+          - listitem [ref=f2e46]:
+            - button [ref=f2e47] [cursor=pointer]:
+              - link "Adjustments" [ref=f2e53]:
+                - /url: /app/user/adjustments
+          - listitem [ref=f2e54]:
+            - button [ref=f2e55] [cursor=pointer]:
+              - link "Quotations" [ref=f2e61]:
+                - /url: /app/user/quotations
+          - listitem [ref=f2e62]:
+            - button "Purchases" [ref=f2e63] [cursor=pointer]:
+              - img [aria-hidden] [ref=f2e66]: 
+            - text:  
+          - listitem [ref=f2e71]:
+            - button "Sales" [ref=f2e72] [cursor=pointer]
+            - text: 
+          - listitem [ref=f2e80]:
+            - button [ref=f2e81] [cursor=pointer]:
+              - link "Transfers" [ref=f2e87]:
+                - /url: /app/user/transfers
+          - listitem [ref=f2e88]:
+            - button "Expenses" [ref=f2e89] [cursor=pointer]
+          - listitem [ref=f2e97]:
+            - button "Peoples" [ref=f2e98] [cursor=pointer]:
+              - img [aria-hidden] [ref=f2e101]: 
+            - text:  
+          - listitem [ref=f2e106]:
+            - button [ref=f2e107] [cursor=pointer]:
+              - link "Roles/Permissions" [ref=f2e113]:
+                - /url: /app/user/roles
+          - listitem [ref=f2e114]:
+            - button [ref=f2e115] [cursor=pointer]:
+              - link "Warehouse" [ref=f2e121]:
+                - /url: /app/user/warehouses
+          - listitem [ref=f2e122]:
+            - button [ref=f2e123] [cursor=pointer]:
+              - link "KPI" [ref=f2e129]:
+                - /url: /app/user/kpi
+          - listitem [ref=f2e130]:
+            - button [ref=f2e131] [cursor=pointer]:
+              - img [aria-hidden] [ref=f2e134]: 
+              - link "Accounting" [ref=f2e137]:
+                - /url: /app/user/accounting
+          - listitem [ref=f2e138]:
+            - button [ref=f2e139] [cursor=pointer]:
+              - link "Payroll" [ref=f2e145]:
+                - /url: /app/user/payroll
+          - listitem [ref=f2e146]:
+            - button [ref=f2e147] [cursor=pointer]:
+              - link "Reports" [ref=f2e153]:
+                - /url: /app/user/report/report-warehouse
+          - listitem [ref=f2e154]:
+            - button "Templates" [ref=f2e155] [cursor=pointer]:
+              - img [aria-hidden] [ref=f2e158]: 
+            - text:  
+          - listitem [ref=f2e163]:
+            - button [ref=f2e164] [cursor=pointer]:
+              - img [aria-hidden] [ref=f2e167]: 
+              - link "Stores" [ref=f2e170]:
+                - /url: /app/user/store
+          - listitem [ref=f2e171]:
+            - button [ref=f2e172] [cursor=pointer]:
+              - img [aria-hidden] [ref=f2e175]: 
+              - link "Payment Methods" [ref=f2e178]:
+                - /url: /app/user/payment-methods
+          - listitem [ref=f2e179]:
+            - button [ref=f2e180] [cursor=pointer]:
+              - img [aria-hidden] [ref=f2e183]: 
+              - link "Field Configuration" [ref=f2e186]:
+                - /url: /app/user/field-configuration
+          - listitem [ref=f2e187]:
+            - button [ref=f2e188] [cursor=pointer]:
+              - link "Settings" [ref=f2e194]:
+                - /url: /app/user/settings
+  - generic [ref=f2e195]:
+    - generic [ref=f2e197]:
+      - button "Show aside menu" [ref=f2e198] [cursor=pointer]:
+        - img [aria-hidden] [ref=f2e199]: 
+      - navigation [ref=f2e201]:
+        - link "Dashboard" [ref=f2e206] [cursor=pointer]:
+          - /url: /app/user/dashboard
+      - navigation [ref=f2e207]:
+        - generic [ref=f2e209]:
+          - list [ref=f2e210]:
+            - listitem [ref=f2e211]:
+              - button "POS" [ref=f2e212] [cursor=pointer]
+            - listitem [ref=f2e213] [cursor=pointer]
+          - button "DP Demo Payroll" [ref=f2e217] [cursor=pointer]:
+            - generic [ref=f2e218]:
+              - generic [ref=f2e219]: DP
+              - generic [ref=f2e220]: Demo Payroll
+            - img [aria-hidden] [ref=f2e221]: 
+    - generic [ref=f2e225]:
+      - generic [ref=f2e226]:
+        - heading "🌆 Good Evening, Demo Payroll" [level=2] [ref=f2e228]:
+          - generic [ref=f2e229]: 🌆 Good Evening
+          - text: ", Demo Payroll"
+        - searchbox "Select Date" [ref=f2e234] [cursor=pointer]: 2026/11/01-2026/11/30
+      - generic [ref=f2e235]:
+        - generic [ref=f2e238] [cursor=pointer]:
+          - heading "Sales" [level=2] [ref=f2e239]
+          - heading "₱ 487.5K" [level=2] [ref=f2e240]
+        - generic [ref=f2e245] [cursor=pointer]:
+          - generic [ref=f2e246]:
+            - heading "Purchases" [level=2] [ref=f2e247]
+            - heading "₱ 253.9K" [level=2] [ref=f2e248]
+          - img [aria-hidden] [ref=f2e250]: 
+        - generic [ref=f2e253] [cursor=pointer]:
+          - generic [ref=f2e254]:
+            - heading "Sales Returns" [level=2] [ref=f2e255]
+            - heading "₱ 367.00" [level=2] [ref=f2e256]
+          - img [aria-hidden] [ref=f2e258]: 
+        - generic [ref=f2e261] [cursor=pointer]:
+          - generic [ref=f2e262]:
+            - heading "Purchases Returns" [level=2] [ref=f2e263]
+            - heading "₱ 524.00" [level=2] [ref=f2e264]
+          - img [aria-hidden] [ref=f2e266]: 
+        - generic [ref=f2e269] [cursor=pointer]:
+          - generic [ref=f2e270]:
+            - heading "Today Total Sales" [level=2] [ref=f2e271]
+            - heading "₱ 0.00" [level=2] [ref=f2e272]
+          - img [aria-hidden] [ref=f2e274]: 
+        - generic [ref=f2e277] [cursor=pointer]:
+          - generic [ref=f2e278]:
+            - heading "Today Total Received(Sales)" [level=2] [ref=f2e279]
+            - heading "₱ 0.00" [level=2] [ref=f2e280]
+          - img [aria-hidden] [ref=f2e282]: 
+        - generic [ref=f2e285] [cursor=pointer]:
+          - generic [ref=f2e286]:
+            - heading "Today Total Purchases" [level=2] [ref=f2e287]
+            - heading "₱ 0.00" [level=2] [ref=f2e288]
+          - img [aria-hidden] [ref=f2e290]: 
+        - generic [ref=f2e294] [cursor=pointer]:
+          - heading "Today Total Expense" [level=2] [ref=f2e295]
+          - heading "₱ 0.00" [level=2] [ref=f2e296]
+      - generic [ref=f2e300]:
+        - generic [ref=f2e303]:
+          - heading "This Week Sales & Purchases" [level=5] [ref=f2e304]
+          - button [ref=f2e307] [cursor=pointer]:
+            - img [aria-hidden] [ref=f2e308]: 
+        - generic [ref=f2e315]:
+          - heading "Top Selling Products" [level=4] [ref=f2e316]
+          - heading "(2026)" [level=4] [ref=f2e317]
+      - generic [ref=f2e323]:
+        - generic [ref=f2e325]:
+          - heading "Top Selling Products (November)" [level=5] [ref=f2e327]
+          - table [ref=f2e330]:
+            - rowgroup [ref=f2e331]:
+              - row [ref=f2e332]:
+                - columnheader "Product" [ref=f2e333]
+                - columnheader "Quantity" [ref=f2e334]
+                - columnheader "Grand Total" [ref=f2e335]
+            - rowgroup [ref=f2e336]:
+              - row [ref=f2e337]:
+                - 'cell "THHN Wire #12 (per meter)" [ref=f2e338]'
+                - cell "548.00 m" [ref=f2e339]
+                - cell "₱ 21,372.00" [ref=f2e341]
+              - row [ref=f2e342]:
+                - 'cell "THHN Wire #14 (per meter)" [ref=f2e343]'
+                - cell "506.00 m" [ref=f2e344]
+                - cell "₱ 14,168.00" [ref=f2e346]
+              - row [ref=f2e347]:
+                - cell "Portland Cement Type 1 40kg" [ref=f2e348]
+                - cell "175.00 bag" [ref=f2e349]
+                - cell "₱ 46,375.00" [ref=f2e351]
+              - row [ref=f2e352]:
+                - cell "PVC Elbow 1/2\"" [ref=f2e353]
+                - cell "148.00 pc" [ref=f2e354]
+                - cell "₱ 2,220.00" [ref=f2e356]
+              - row [ref=f2e357]:
+                - cell "Deformed Bar 12mm x 6m" [ref=f2e358]
+                - cell "135.00 pc" [ref=f2e359]
+                - cell "₱ 40,230.00" [ref=f2e361]
+        - heading "Top 5 Customers (November)" [level=5] [ref=f2e365]
+      - generic [ref=f2e373]:
+        - heading "Recent Sales" [level=5] [ref=f2e375]
+        - table [ref=f2e378]:
+          - rowgroup [ref=f2e379]:
+            - row [ref=f2e380]:
+              - columnheader "Reference" [ref=f2e381]
+              - columnheader "Customer" [ref=f2e382]
+              - columnheader "Status" [ref=f2e383]
+              - columnheader "Grand Total" [ref=f2e384]
+              - columnheader "Paid" [ref=f2e385]
+              - columnheader "Due" [ref=f2e386]
+              - columnheader "Payment Status" [ref=f2e387]
+          - rowgroup [ref=f2e388]:
+            - row [ref=f2e389]:
+              - cell "SA_111343" [ref=f2e390]
+              - cell "Casiguran National High School" [ref=f2e391]
+              - cell "Completed" [ref=f2e392]
+              - cell "₱ 16,850.00" [ref=f2e394]
+              - cell "₱ 16,850.00" [ref=f2e395]
+              - cell "₱ 0.00" [ref=f2e396]
+              - cell "Paid" [ref=f2e397]
+            - row [ref=f2e399]:
+              - cell "SA_111342" [ref=f2e400]
+              - cell "Sorsogon Builders Inc." [ref=f2e401]
+              - cell "Completed" [ref=f2e402]
+              - cell "₱ 20,286.00" [ref=f2e404]
+              - cell "₱ 20,286.00" [ref=f2e405]
+              - cell "₱ 0.00" [ref=f2e406]
+              - cell "Paid" [ref=f2e407]
+            - row [ref=f2e409]:
+              - cell "SA_111341" [ref=f2e410]
+              - cell "Gubat Hardware Resellers" [ref=f2e411]
+              - cell "Completed" [ref=f2e412]
+              - cell "₱ 13,520.00" [ref=f2e414]
+              - cell "₱ 6,760.00" [ref=f2e415]
+              - cell "₱ 6,760.00" [ref=f2e416]
+              - cell "Partial" [ref=f2e417]
+            - row [ref=f2e419]:
+              - cell "SA_111340" [ref=f2e420]
+              - cell "JM Construction Services" [ref=f2e421]
+              - cell "Completed" [ref=f2e422]
+              - cell "₱ 22,089.00" [ref=f2e424]
+              - cell "₱ 22,089.00" [ref=f2e425]
+              - cell "₱ 0.00" [ref=f2e426]
+              - cell "Paid" [ref=f2e427]
+            - row [ref=f2e429]:
+              - cell "SA_111339" [ref=f2e430]
+              - cell "Bulan Water District" [ref=f2e431]
+              - cell "Completed" [ref=f2e432]
+              - cell "₱ 13,060.00" [ref=f2e434]
+              - cell "₱ 13,060.00" [ref=f2e435]
+              - cell "₱ 0.00" [ref=f2e436]
+              - cell "Paid" [ref=f2e437]
+      - generic [ref=f2e442]:
+        - heading "Stock Alert" [level=5] [ref=f2e444]
+        - table [ref=f2e447]:
+          - rowgroup [ref=f2e448]:
+            - row [ref=f2e449]:
+              - columnheader "Code" [ref=f2e450]
+              - columnheader "Product" [ref=f2e451]
+              - columnheader "Warehouse" [ref=f2e452]
+              - columnheader "Quantity" [ref=f2e453]
+              - columnheader "Alert Quantity" [ref=f2e454]
+          - rowgroup
+    - contentinfo [ref=f2e456]:
+      - paragraph [ref=f2e457]:
+        - text: All rights reserved by InfyOm Technologies © 2026
+        - link:
+          - /url: "#"
+      - generic [ref=f2e458]: v2.2.4
